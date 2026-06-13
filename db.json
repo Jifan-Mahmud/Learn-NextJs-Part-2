@@ -1,0 +1,96 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphone",
+      "price": 99.99,
+      "description": "Over-ear headphones with active noise cancellation and 30 hours of battery life.",
+      "category": "Electronics",
+      "image": "https://example.com/images/headphones.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Stainless Steel Water Bottle",
+      "price": 24.95,
+      "description": "Vacuum insulated, keeps drinks hot or cold for 12 hours. BPA-free.",
+      "category": "Kitchen",
+      "image": "https://example.com/images/water-bottle.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Yoga Mat with Carry Strap",
+      "price": 39.99,
+      "description": "Eco-friendly, non-slip, 6mm thick yoga mat for comfortable practice.",
+      "category": "Sports",
+      "image": "https://example.com/images/yoga-mat.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Smart LED Bulb (2-Pack)",
+      "price": 18.50,
+      "description": "Color-changing, Wi-Fi enabled, works with Alexa and Google Home.",
+      "category": "Electronics",
+      "image": "https://example.com/images/smart-bulb.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Leather Wallet for Men",
+      "price": 29.99,
+      "description": "Genuine leather, RFID blocking, multiple card slots and coin pocket.",
+      "category": "Fashion",
+      "image": "https://example.com/images/wallet.jpg"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "price": 12.99,
+      "rating": 4.8,
+      "published": 1988,
+      "cover": "https://i.ibb.co/1G5YQZB/book1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "genre": "Self-Help",
+      "price": 15.99,
+      "rating": 4.9,
+      "published": 2018,
+      "cover": "https://i.ibb.co/1G5YQZB/book2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Classic",
+      "price": 10.99,
+      "rating": 4.7,
+      "published": 1960,
+      "cover": "https://i.ibb.co/1G5YQZB/book3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "genre": "Finance",
+      "price": 13.99,
+      "rating": 4.6,
+      "published": 1997,
+      "cover": "https://i.ibb.co/1G5YQZB/book4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "price": 14.99,
+      "rating": 4.9,
+      "published": 1997,
+      "cover": "https://i.ibb.co/1G5YQZB/book5.jpg"
+    }
+  ]
+}
